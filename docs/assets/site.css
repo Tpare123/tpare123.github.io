@@ -88,6 +88,9 @@ summary::before { content:""; position:absolute; z-index:-1; inset:0; background
 .slot,.project { display:block; margin-top:17px; padding:12px; border-radius:9px; font-size:14px }
 .slot { border:1px dashed color-mix(in srgb,var(--tone) 46%,transparent); text-align:center; color:var(--muted) }
 .project { background:var(--paper) }
+.release { display:inline-flex; align-items:center; gap:5px; padding:11px 4px; margin-top:4px; font-size:14px; font-weight:650; color:var(--tone) }
+.release .icon { width:16px; height:16px }
+.release:hover { text-decoration:underline }
 .project strong { display:flex; align-items:center; justify-content:space-between; color:var(--tone) }
 .status { display:flex; align-items:center; justify-content:space-between; color:var(--muted); font-size:14px; padding:26px 0 54px }
 .status>span { display:flex; align-items:center; gap:10px }
