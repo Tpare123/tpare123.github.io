@@ -98,7 +98,12 @@ summary::before { content:""; position:absolute; z-index:-1; inset:0; background
 .modes button[aria-pressed=true] .icon { color:var(--accent) }
 .about { border-top:1px solid var(--line) }
 .essay { display:flex; gap:6%; justify-content:space-between; align-items:baseline; padding:46px 0 28px }
-.essay h2 { font-size:20px; white-space:nowrap }
+.essay h2 { font-size:20px; white-space:nowrap; margin-bottom:9px }
+.essay a { width:fit-content; min-height:38px }
+#contact { min-width:27% }
+#contact address { font-style:normal }
+#contact a { gap:10px; font-weight:500; white-space:nowrap }
+#contact .icon { width:18px; height:18px }
 .essay p { color:var(--muted); max-width:38em; line-height:1.9 }
 .essay a, .links { display:flex; align-items:center; gap:6px; font-weight:600; color:var(--accent) }
 footer { height:88px; justify-content:space-between; font-size:14px; color:var(--muted) }
@@ -135,7 +140,8 @@ footer a { gap:8px; padding:10px 0 }
   :lang(en) h1 { font-size:clamp(32px,6.3vw,44px) }
   .bio { font-size:14px; margin-top:10px }
   .handle { top:18px; right:18px }
-  .essay { display:grid; gap:14px; padding:30px 0 5px }
+  .essay { display:grid; gap:24px; padding:30px 0 5px }
+  .essay a { min-height:44px }
   .essay p { font-size:15px }
   .status { padding:20px 0 32px; flex-wrap:wrap; gap:6px }
   .modes button { padding:0 8px; font-size:13px; gap:4px }
