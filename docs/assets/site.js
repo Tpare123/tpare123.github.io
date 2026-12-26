@@ -11,16 +11,6 @@ const dark = () => root.dataset.theme === 'dark'
 function save(key,value) {
   try { localStorage.setItem(key,value) } catch {}
 }
-function tick() {
-  const now = new Date(Date.now()+8*3600000)
-  const hour = now.getUTCHours(), minute = now.getUTCMinutes()
-  clock.style.setProperty('--hour', (30*hour+minute/2)+'deg')
-  clock.style.setProperty('--minute', minute*6+'deg')
-  clock.querySelector('time').textContent = now.toISOString().slice(11,19)
-}
-tick()
-clock.hidden = false
-setInterval(tick,1000)
 
 // Use a tiny embedded sample so Canvas also works when opening index.html offline.
 const buffer = document.createElement('canvas')
@@ -108,8 +98,22 @@ addEventListener('resize',syncNavigation)
 syncNavigation()
 const lang=document.querySelector('.lang')
 const languagePath=location.protocol==='file:' ? lang.href : new URL('./',lang.href).href
+const folders=[...document.querySelectorAll('.folder')]
 function syncLanguage(){
-  lang.href=languagePath+(location.hash==='#about'?'#about':'')
+  const hash=location.hash
+  const folder=folders.find(f=>'#'+f.id===hash)
+  if(folder) folder.open=true
+  lang.href=languagePath+(folder || hash==='#about' || hash==='#catalog'?hash:'')
+}
+for(const folder of folders){
+  folder.addEventListener('toggle',()=>{
+    const hash='#'+folder.id
+    if(folder.open && location.hash!==hash || !folder.open && location.hash===hash){
+      const active=folder.open?folder:folders.find(f=>f.open)
+      lang.href=languagePath+(active?'#'+active.id:'')
+      if(location.protocol!=='file:') history.replaceState(null,'',active?'#'+active.id:'#catalog')
+    }
+  })
 }
 addEventListener('hashchange',syncLanguage)
 syncLanguage()

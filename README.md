@@ -4,7 +4,7 @@
 
 [![Tpare，戴着蓝帽子和墨镜的红黑头像](docs/assets/social.png)](https://tpare123.github.io/)
 
-这里是我的个人主页。试试头像旁边的三个按钮，看看同一顶蓝帽子在立体、像素和字符三种画风下的样子。
+这里是我的软件目录。按用途分为[开发与自动化](https://tpare123.github.io/#dev)、[学习与研究](https://tpare123.github.io/#research)和[日常与办公](https://tpare123.github.io/#daily)。点击文件夹即可展开。
 
 网站由 GitHub Pages 从 `main` 分支的 `docs/` 目录发布。下载后也可以直接打开 `docs/index.html` 离线浏览。
 

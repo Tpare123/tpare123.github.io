@@ -1,7 +1,11 @@
 # Tpare
 
-> I’m Tpare, also known as Tpare123 on GitHub. I write small tools for things I find myself doing over and over.
+> Browse software by Tpare for development, learning and everyday productivity.
 
-- [个人主页](https://tpare123.github.io/) — 我是 Tpare，在 GitHub 上叫 Tpare123。我喜欢把每天反复做的事写成顺手的小工具。这里是我的个人主页。
-- [Personal homepage](https://tpare123.github.io/en/)
+- [开发与自动化](https://tpare123.github.io/#dev) / [Development & automation](https://tpare123.github.io/en/#dev)
+- [学习与研究](https://tpare123.github.io/#research) / [Learning & research](https://tpare123.github.io/en/#research)
+- [日常与办公](https://tpare123.github.io/#daily) / [Everyday productivity](https://tpare123.github.io/en/#daily)
+
+- [软件目录](https://tpare123.github.io/) — 按用途浏览 Tpare 的软件目录，涵盖开发与自动化、学习与研究、日常与办公三类工具。
+- [Software directory](https://tpare123.github.io/en/)
 - [GitHub profile](https://github.com/Tpare123)
