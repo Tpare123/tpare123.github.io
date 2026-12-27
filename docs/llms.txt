@@ -6,13 +6,12 @@
 - [学习与研究](https://tpare123.github.io/#research) / [Learning & research](https://tpare123.github.io/en/#research)
 - [日常与办公](https://tpare123.github.io/#daily) / [Everyday productivity](https://tpare123.github.io/en/#daily)
 
-- [叠页 Dieye / Dieye](https://github.com/Tpare123/Dieye) — PDF 和 Word 分段缩印。讲义四合一，表格单独一面，离线导出一份打印店可用的 PDF。 Offline N-up printing for PDF and Word. Mix four slides per side and full-page tables in one print-ready PDF. [Windows x64](https://github.com/Tpare123/Dieye/releases/latest)
+- [叠页 / Dieye](https://github.com/Tpare123/Dieye) — PDF 和 Word 分段缩印。讲义四合一，表格单独一面，离线导出一份可直接送印的 PDF。 Offline N-up printing for PDF and Word. Mix four slides per side and full-page tables in one print-ready PDF. [Windows x64](https://github.com/Tpare123/Dieye/releases/latest)
 - [观市 / Guanshi](https://github.com/Tpare123/Guanshi) — 查看 A 股、美股永续合约、数字资产 K 线和汇率。自选趋势与挂单分析仅供参考，投资有风险，盈亏自负。 Chart A-shares, equity perpetuals, crypto and FX. Watchlist analysis is for reference only. Investing involves risk and you bear any losses. [Windows x64](https://github.com/Tpare123/Guanshi/releases/latest)
 - [Codex 额度调度器 / Codex Quota Scheduler](https://github.com/Tpare123/Codex-Quota-Scheduler) — 查看 5 小时和每周额度，设置定时激活。额度恢复后，让电脑按优先级续跑中断的会话。 Track five-hour and weekly limits, schedule warmups, and resume interrupted sessions on your PC in priority order after a reset. [Windows / Android](https://github.com/Tpare123/Codex-Quota-Scheduler/releases/latest)
 - [拾影 / Shiying](https://github.com/Tpare123/Shiying) — 把长页面拼成一张图，圈出重点后直接粘贴到输入框。也能贴图、录屏，或将视频输出到虚拟摄像头。 Stitch a scrolling page, mark it up and paste it into a chat. Pin screenshots, record your screen or send video to a virtual camera. [Windows x64](https://github.com/Tpare123/Shiying/releases/latest)
 - [应用代理开关 / AppProxySwitch](https://github.com/Tpare123/AppProxySwitch) — 配合 Clash Verge Rev，让编辑器走代理、浏览器直连。在托盘切换预设，按应用检查实际连接。 Choose proxy or direct routing per app with Clash Verge Rev. Switch presets from the tray and inspect live connections. [Windows x64](https://github.com/Tpare123/AppProxySwitch/releases/latest)
 
-- [叠页 · PDF 和 Word 分段缩印实测](https://tpare123.github.io/dieye/) / [Dieye · mixed N-up printing example](https://tpare123.github.io/en/dieye/)
 - [软件目录](https://tpare123.github.io/) — 按用途浏览 Tpare 的软件目录，涵盖开发与自动化、学习与研究、日常与办公三类工具。
 - [Software directory](https://tpare123.github.io/en/)
 - [GitHub profile](https://github.com/Tpare123)
